@@ -36,6 +36,7 @@ Actualmente he liderado equipos en el sector de transportes, transformando requi
 - **Backend Escalable:** Diseño de APIs robustas, microservicios, optimización de base de datos
 - **Full-Stack Development:** Soluciones completas desde frontend reactivo hasta infraestructura
 - **Architecture & Design:** Patrones de diseño, arquitectura limpia, SOLID principles
+- **Testing & QA:** Estrategias de testing, cobertura de código, automatización de pruebas unitarias e integración
 - **Performance Optimization:** Análisis y mejora de rendimiento en código y sistemas
 - **Team Leadership:** Gestión técnica de equipos, mentoría y buenas prácticas
 
@@ -83,13 +84,21 @@ Actualmente he liderado equipos en el sector de transportes, transformando requi
 <img src="https://img.shields.io/badge/-OpenAI_API-05122A?style=for-the-badge&color=412991">
 <img src="https://img.shields.io/badge/-Ollama-05122A?style=for-the-badge&color=4ea8a1">
 
+**Testing & QA**
+
+<img src="https://img.shields.io/badge/-Jest-05122A?style=for-the-badge&color=15c213">
+<img src="https://img.shields.io/badge/-PyTest-05122A?style=for-the-badge&color=0a9edc">
+<img src="https://img.shields.io/badge/-JUnit-05122A?style=for-the-badge&color=25a162">
+<img src="https://img.shields.io/badge/-Cypress-05122A?style=for-the-badge&color=17c99b">
+<img src="https://img.shields.io/badge/-SonarQube-05122A?style=for-the-badge&color=cb2029">
+
 </div>
 
 ## 🔗 Conecta conmigo
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/j0rsandev/"><img src="https://img.shields.io/badge/LinkedIn-jorge--andrés--santillán--ventura-269ee2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/j0rsan/"><img src="https://img.shields.io/badge/LinkedIn-jorge--andrés--santillán--ventura-269ee2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="mailto:j.sanventura@gmail.com"><img src="https://img.shields.io/badge/Email-j.sanventura@gmail.com-3cb371?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
 </div>
